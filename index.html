@@ -112,8 +112,8 @@ pre.code .ln{color:#3d5290;text-align:right;padding-right:14px;user-select:none}
 </header>
 
 <style>
-.marq{background:var(--band2);border-block:1px solid #ffffff12;overflow:hidden;padding:18px 0;color:#9fb3e8}
-.marq .row{display:flex;gap:44px;width:max-content;animation:mq 40s linear infinite}
+.marq{background:var(--band2);border-block:1px solid #ffffff12;overflow:hidden;padding:18px 0;color:#9fb3e8;-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.marq .row{display:flex;gap:44px;padding-right:44px;width:max-content;animation:mq 45s linear infinite!important}
 .marq:hover .row{animation-play-state:paused}
 .marq span{display:flex;align-items:center;gap:10px;font:600 16px "Red Hat Display";white-space:nowrap}.marq i{font-size:26px}
 @keyframes mq{to{transform:translateX(-50%)}}
@@ -229,7 +229,7 @@ section{padding:clamp(64px,9vw,112px) 0}
 .fx .ico svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .fx h4{font:700 17.5px "Red Hat Display";margin:14px 0 0}.fx p{color:var(--soft);font-size:15px;margin:6px 0 0}
 .hack{margin-top:16px;background:linear-gradient(135deg,#e0115f,#9e0b45);color:#fff;border-radius:16px;padding:22px;display:flex;gap:16px;align-items:center}
-.hack b{font:900 38px "Red Hat Display"}.hack h4{font:700 18px "Red Hat Display";margin:0}.hack p{margin:4px 0 0;font-size:15px;color:#ffe1ec}
+.hack b{flex:none;font:900 38px "Red Hat Display";line-height:1}.hack div{flex:1}.hack h4{font:700 18px "Red Hat Display";margin:0}.hack p{margin:4px 0 0;font-size:15px;color:#ffe1ec}
 </style>
 <section id="experiencia"><div class="wrap">
   <div class="rv" style="margin-bottom:40px"><h2>Experiencia profesional</h2>
