@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Juan Diego Quintero · Desarrollador Full Stack</title>
+<meta name="claude:search" content="Portafolio personal de un desarrollador full stack: proyectos con capturas, tecnologías, experiencia, stack y herramientas de IA. Fondo azul profundo con acento magenta, editor de código animado en la portada y tarjetas de proyectos que aparecen al hacer scroll. Página de portafolio, hoja de vida web, developer portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;900&family=Red+Hat+Text:wght@400;500;600&family=Red+Hat+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/devicon@2.16.0/devicon.min.css">
+<style>
+:root{color-scheme:light dark;--band:#0b1f4b;--band2:#071535;--bg:light-dark(#f4f6fb,#070f26);--panel:light-dark(#ffffff,#0d1a3d);--ink:light-dark(#0b1630,#e7ecf8);--soft:light-dark(#4a5677,#9eabcb);--line:light-dark(#dde3f0,#1d2d58);--acc:#e0115f;--acc2:light-dark(#b30d4c,#ff4f8f);--cy:#5fd4ff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;line-height:1.05;margin:0}
+h2{font-size:clamp(32px,4.4vw,50px);font-weight:900;letter-spacing:-.02em}
+a{color:inherit}.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.lead{color:var(--soft);max-width:62ch;margin:14px 0 0}
+.chip{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;padding:5px 11px;border-radius:99px;background:light-dark(#eef1f8,#132350);color:var(--ink);border:1px solid var(--line)}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--band) 88%,transparent);backdrop-filter:blur(12px);color:#fff;border-bottom:1px solid #ffffff14}
+nav .wrap{display:flex;align-items:center;gap:20px;height:64px}
+.logo{font:900 20px "Red Hat Display";text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo b{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:var(--acc);font-size:15px}
+.links{display:flex;gap:4px;margin-left:auto;overflow-x:auto}
+.links a{text-decoration:none;font-size:15px;padding:10px 12px;border-radius:8px;color:#c9d4f2;white-space:nowrap}
+.links a:hover,.links a:focus-visible{color:#fff;background:#ffffff14;outline:none}
+@media(max-width:820px){.links{display:none}}
+nav .cta{margin-left:auto}@media(min-width:821px){nav .cta{margin-left:8px}}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:12px;font-weight:600;text-decoration:none;font-size:15.5px;transition:transform .2s,box-shadow .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}.btn:focus-visible{outline:3px solid var(--cy);outline-offset:2px}
+.btn.p{background:var(--acc);color:#fff;box-shadow:0 10px 30px -10px #e0115f99}.btn.p:hover{box-shadow:0 16px 40px -10px #e0115fcc}
+.btn.g{border:1px solid #ffffff38;color:#fff}.btn.g:hover{background:#ffffff12}
+</style>
+<nav><div class="wrap">
+  <a class="logo" href="#inicio"><b>JQ</b>Juan Quintero</a>
+  <div class="links"><a href="#proyectos">Proyectos</a><a href="#experiencia">Experiencia</a><a href="#stack">Stack</a><a href="#ia">IA</a><a href="#formacion">Formación</a></div>
+  <a class="btn p cta" href="#contacto">Contáctame</a>
+</div></nav>
+
+<style>
+.hero{position:relative;background:radial-gradient(1200px 600px at 85% 10%,#16307a 0%,transparent 60%),linear-gradient(180deg,var(--band),var(--band2));color:#fff;overflow:hidden;padding:clamp(48px,8vw,96px) 0 clamp(56px,8vw,96px)}
+#net{position:absolute;inset:0;width:100%;height:100%;opacity:.55}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,5vw,64px);align-items:center}
+@media(max-width:960px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.status{display:inline-flex;align-items:center;gap:10px;font-size:14px;color:#c9f5dc;background:#0f3a2c80;border:1px solid #2fbf7a55;padding:6px 14px;border-radius:99px}
+.status i{width:8px;height:8px;border-radius:50%;background:#2fdc8a;box-shadow:0 0 0 0 #2fdc8a;animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px #2fdc8a00}100%{box-shadow:0 0 0 0 #2fdc8a00}}
+.hero h1{font-size:clamp(40px,6vw,72px);font-weight:900;letter-spacing:-.03em;margin:22px 0 0}
+.hero h1 span{display:block;font-size:.5em;font-weight:700;color:#9fb3e8;letter-spacing:-.01em;margin-top:10px}
+.role{font:500 clamp(18px,2vw,22px) "Red Hat Display";margin-top:18px;color:#dfe7ff;min-height:1.6em}
+.role b{color:#ff6fa3;font-weight:700}.role .cur{display:inline-block;width:2px;height:1.05em;background:#ff6fa3;vertical-align:-3px;margin-left:3px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.hero p.intro{color:#b9c6ea;max-width:54ch;margin:16px 0 0}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:36px;max-width:520px}
+.kpis div{border-left:2px solid var(--acc);padding:2px 0 2px 14px}
+.kpis b{display:block;font:900 clamp(26px,3vw,34px) "Red Hat Display"}.kpis span{font-size:13.5px;color:#9fb3e8;line-height:1.35;display:block}
+.ide{position:relative;border-radius:16px;background:#0a1430;border:1px solid #2a3f7a;box-shadow:0 40px 80px -30px #000c,0 0 0 1px #ffffff08 inset;overflow:hidden;transform:perspective(1400px) rotateY(-6deg) rotateX(3deg);transition:transform .6s}
+.ide:hover{transform:none}
+@media(max-width:960px){.ide{transform:none}}
+.ide .top{display:flex;align-items:center;gap:8px;padding:12px 14px;background:#0d1a3d;border-bottom:1px solid #1f3166}
+.ide .top i{width:11px;height:11px;border-radius:50%;background:#ff5f57}.ide .top i:nth-child(2){background:#febc2e}.ide .top i:nth-child(3){background:#28c840}
+.tabs{display:flex;gap:2px;margin-left:12px;font:13px "Red Hat Mono"}.tabs span{padding:4px 10px;border-radius:6px;color:#7f92c4}.tabs span.on{background:#16295c;color:#fff}
+pre.code{margin:0;padding:18px 18px 18px 0;font:13.5px/1.7 "Red Hat Mono",monospace;color:#d6def5;min-height:392px;white-space:pre-wrap;display:grid;grid-template-columns:44px minmax(0,1fr)}
+pre.code .ln{color:#3d5290;text-align:right;padding-right:14px;user-select:none}
+.k{color:#ff79b0}.s{color:#9ee6a8}.p{color:#5fd4ff}.c{color:#5e72a8;font-style:italic}.n{color:#ffcb6b}
+.caret{display:inline-block;width:8px;height:1.1em;background:#5fd4ff;vertical-align:-3px;animation:blink 1s steps(1) infinite}
+.term{border-top:1px solid #1f3166;background:#08112a;padding:12px 18px;font:13px/1.6 "Red Hat Mono";color:#8aa0d6;min-height:74px}
+.term .ok{color:#2fdc8a}
+.float{position:absolute;right:-8px;bottom:84px;background:#fff;color:#0b1630;border-radius:14px;padding:12px 16px;font-size:14px;font-weight:600;box-shadow:0 20px 40px -12px #000a;display:flex;gap:10px;align-items:center;animation:bob 5s ease-in-out infinite}
+.float i{width:30px;height:30px;border-radius:8px;background:var(--acc);display:grid;place-items:center;color:#fff;font-style:normal}
+@keyframes bob{50%{transform:translateY(-10px)}}
+@media(max-width:600px){.float{display:none}pre.code{font-size:12.5px;min-height:360px}}
+</style>
+<header class="hero" id="inicio">
+  <canvas id="net" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div>
+      <span class="status"><i></i>Disponible para nuevas oportunidades</span>
+      <h1>Juan Diego Quintero<span>Desarrollador Full Stack</span></h1>
+      <div class="role" aria-live="polite">Construyo <b id="typed">APIs y microservicios</b><span class="cur"></span></div>
+      <p class="intro">Hago aplicaciones web y móviles de punta a punta: interfaces en React y Next.js, APIs en Node, NestJS, FastAPI y Laravel, bases de datos relacionales y las integraciones que las conectan con el mundo real: pagos, WhatsApp, OCR, videollamadas y firmas digitales.</p>
+      <div class="acts">
+        <a class="btn p" href="#proyectos">Ver proyectos →</a>
+        <a class="btn g" href="https://github.com/JuanQuinteroSoft"><i class="devicon-github-original"></i>GitHub</a>
+        <a class="btn g" href="https://www.linkedin.com/in/juanquinterodev">LinkedIn</a>
+      </div>
+      <div class="kpis">
+        <div><b data-n="2">0</b><span>+ años en proyectos en producción</span></div>
+        <div><b data-n="4">0</b><span>productos propios en desarrollo</span></div>
+        <div><b data-n="9">0</b><span>APIs de terceros integradas</span></div>
+      </div>
+    </div>
+    <div style="position:relative">
+      <div class="ide" aria-label="Editor de código animado">
+        <div class="top"><i></i><i></i><i></i><div class="tabs"><span class="on">juan.ts</span><span>vytra.ts</span><span>mibarber.ts</span></div></div>
+        <pre class="code"><span class="ln" id="ln"></span><code id="code"></code></pre>
+        <div class="term" id="term">$ pnpm dev</div>
+      </div>
+      <div class="float"><i>✓</i>Sincronizado offline · 0 conflictos</div>
+    </div>
+  </div>
+</header>
+
+<style>
+.marq{background:var(--band2);border-block:1px solid #ffffff12;overflow:hidden;padding:18px 0;color:#9fb3e8}
+.marq .row{display:flex;gap:44px;width:max-content;animation:mq 40s linear infinite}
+.marq:hover .row{animation-play-state:paused}
+.marq span{display:flex;align-items:center;gap:10px;font:600 16px "Red Hat Display";white-space:nowrap}.marq i{font-size:26px}
+@keyframes mq{to{transform:translateX(-50%)}}
+</style>
+<div class="marq" aria-hidden="true"><div class="row" id="marq"></div></div>
+
+<style>
+section{padding:clamp(64px,9vw,112px) 0}
+.feat{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:clamp(40px,6vw,72px)}
+.feat.rev{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr)}.feat.rev .shot{order:2}
+@media(max-width:900px){.feat,.feat.rev{grid-template-columns:minmax(0,1fr)}.feat.rev .shot{order:0}}
+.shot{position:relative;border-radius:16px;overflow:hidden;background:var(--band);border:1px solid var(--line);box-shadow:0 30px 60px -28px #0b1f4b88;transform-style:preserve-3d;transition:transform .3s ease-out}
+.shot .bar{display:flex;align-items:center;gap:6px;padding:10px 12px;background:#0d1a3d}.shot .bar i{width:9px;height:9px;border-radius:50%;background:#33497f}
+.shot .bar span{margin-left:10px;font:12px "Red Hat Mono";color:#8aa0d6;background:#08112a;padding:3px 12px;border-radius:6px;flex:1;max-width:320px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.shot img{display:block;width:100%;height:auto}
+.shot .phone{position:absolute;right:4%;bottom:-6%;width:22%;border-radius:18px;border:5px solid #0b1630;box-shadow:0 20px 40px -10px #000c;overflow:hidden}
+.shot .phone img{aspect-ratio:430/760;object-fit:cover;object-position:top}
+.tag{font:700 14px "Red Hat Display";color:var(--acc2);display:flex;align-items:center;gap:8px}
+.feat h3{font-size:clamp(28px,3.2vw,40px);font-weight:900;letter-spacing:-.02em;margin-top:10px}
+.feat p{color:var(--soft);margin:14px 0 0}
+.feat ul{margin:16px 0 0;padding:0;list-style:none;display:grid;gap:8px}
+.feat li{padding-left:24px;position:relative;font-size:15.5px}.feat li::before{content:"";position:absolute;left:0;top:.6em;width:12px;height:2px;background:var(--acc)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.priv::before{content:"";width:8px;height:8px;border-radius:2px;background:var(--soft)}.priv{display:inline-flex;align-items:center;gap:8px;margin-top:18px;font-size:14px;color:var(--soft)}
+.cli{background:#08112a;color:#c9d4f2;font:13.5px/1.75 "Red Hat Mono",monospace;padding:20px 22px;min-height:300px}
+.cli .ok{color:#2fdc8a}.cli .d{color:#5e72a8}.cli .w{color:#ffcb6b}
+</style>
+<section id="proyectos"><div class="wrap">
+  <div class="rv"><h2>Productos que estoy construyendo</h2>
+  <p class="lead">Proyectos propios, de la idea a la arquitectura y el código. Sus repositorios son privados: las capturas son de las apps corriendo y la demo con el código la muestro en entrevista.</p></div>
+
+  <article class="feat rv">
+    <div class="shot tilt"><div class="bar"><i></i><i></i><i></i><span>vytra.co</span></div><img src="img/vytra.jpg" alt="Página de inicio de Vytra Cloud con la pantalla del punto de venta en computador y celular"></div>
+    <div>
+      <div class="tag">SaaS · Punto de venta</div>
+      <h3>Vytra Cloud</h3>
+      <p>Punto de venta e inventario para tiendas que sigue vendiendo aunque se caiga el internet. Cada caja guarda las ventas en el dispositivo y sincroniza sola al volver la conexión, sin duplicados ni choques de numeración.</p>
+      <ul><li>Offline-first y multi-negocio con datos aislados por tenant</li><li>Una sola app React para web, escritorio (Tauri) y celular (Capacitor)</li><li>Caja con apertura, arqueo y cierre; pagos mixtos, devoluciones e impuestos por producto</li><li>Roles y permisos, auditoría, planes y módulos activables</li></ul>
+      <div class="chips"><span class="chip">React</span><span class="chip">TypeScript</span><span class="chip">NestJS</span><span class="chip">Prisma</span><span class="chip">PostgreSQL</span><span class="chip">IndexedDB · Dexie</span><span class="chip">TanStack Query</span><span class="chip">Zustand</span><span class="chip">Tauri</span><span class="chip">Capacitor</span><span class="chip">Astro</span><span class="chip">Turborepo</span></div>
+      <div class="priv">Repositorio privado · 12 fases entregadas</div>
+    </div>
+  </article>
+
+  <article class="feat rev rv">
+    <div class="shot tilt"><div class="bar"><i></i><i></i><i></i><span>mibarber.co/negocios</span></div><img src="img/mibarber.jpg" alt="Página de MiBarber para dueños de barberías"><div class="phone"><img src="img/mibarber-movil.jpg" alt="Pantalla móvil de reserva de MiBarber"></div></div>
+    <div>
+      <div class="tag">SaaS · Reservas</div>
+      <h3>MiBarber</h3>
+      <p>Plataforma de agendamiento para barberías. Cada barbería tiene su página de reservas en su propio subdominio; los clientes reservan sin crear cuenta y el dueño administra barberos, horarios y planes desde un panel.</p>
+      <ul><li>Monorepo: API, web instalable como PWA y app móvil para clientes, barberos y dueños</li><li>Motor de disponibilidad compartido entre los tres clientes</li><li>Suscripciones con prueba de 14 días y cobro con Mercado Pago</li><li>Recordatorios por WhatsApp y link con QR para cada barbería</li></ul>
+      <div class="chips"><span class="chip">Next.js</span><span class="chip">NestJS</span><span class="chip">Expo · React Native</span><span class="chip">Drizzle ORM</span><span class="chip">PostgreSQL</span><span class="chip">Redis</span><span class="chip">Zod</span><span class="chip">JWT</span><span class="chip">S3</span><span class="chip">Docker</span></div>
+      <div class="priv">Repositorio privado · en desarrollo</div>
+    </div>
+  </article>
+
+  <article class="feat rv">
+    <div class="shot tilt"><div class="bar"><i></i><i></i><i></i><span>Clipper Studio · escritorio</span></div><img src="img/clipper.jpg" alt="Pantalla de inicio de la app de escritorio Clipper Studio"></div>
+    <div>
+      <div class="tag">IA · App de escritorio</div>
+      <h3>Clipper Studio</h3>
+      <p>Saca clips verticales para TikTok, Reels y Shorts de videos largos. Transcribe el video, la IA propone los mejores momentos con su gancho y exporta en 1080×1920 con subtítulos.</p>
+      <ul><li>Transcripción local con Whisper, en tarjeta gráfica o procesador</li><li>Detecta el hardware y elige solo el modelo y el codificador (NVENC o CPU)</li><li>Claude propone los momentos; el usuario ajusta tiempos y ganchos</li><li>Instaladores de un clic para Ubuntu y Windows</li></ul>
+      <div class="chips"><span class="chip">Python</span><span class="chip">faster-whisper</span><span class="chip">Anthropic API</span><span class="chip">FFmpeg</span><span class="chip">yt-dlp</span><span class="chip">pywebview</span><span class="chip">JavaScript</span></div>
+      <div class="priv">Repositorio privado</div>
+    </div>
+  </article>
+
+  <article class="feat rev rv">
+    <div class="shot"><div class="bar"><i></i><i></i><i></i><span>bot-binance — terminal</span></div>
+<div class="cli" id="cli"></div></div>
+    <div>
+      <div class="tag">Fintech · Trading algorítmico</div>
+      <h3>Bot Binance</h3>
+      <p>Sistema de trading algorítmico para Binance Spot, auditable y con el riesgo primero: hoy lee datos de mercado en tiempo real y los guarda en PostgreSQL. La operación en vivo está apagada a propósito hasta pasar backtesting.</p>
+      <ul><li>Arquitectura por capas: mercado, indicadores, señales, riesgo y estrategias</li><li>Datos por WebSocket, persistencia asíncrona y migraciones</li><li>Lint, tipos y pruebas unitarias e de integración en Docker</li></ul>
+      <div class="chips"><span class="chip">Python</span><span class="chip">SQLAlchemy async</span><span class="chip">Alembic</span><span class="chip">PostgreSQL</span><span class="chip">WebSockets</span><span class="chip">Pydantic</span><span class="chip">Docker</span><span class="chip">pytest</span></div>
+      <div class="priv">Repositorio privado · en desarrollo</div>
+    </div>
+  </article>
+</div></section>
+
+<style>
+.alt{background:var(--panel);border-block:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:18px;margin-top:40px}
+.card{position:relative;display:flex;flex-direction:column;background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:24px;text-decoration:none;transition:transform .25s,border-color .25s,box-shadow .25s;overflow:hidden}
+.card::after{content:"";position:absolute;inset:0;background:radial-gradient(400px circle at var(--mx,50%) var(--my,0%),#e0115f1c,transparent 45%);opacity:0;transition:opacity .3s;pointer-events:none}
+.card:hover{transform:translateY(-4px);border-color:#e0115f66;box-shadow:0 24px 40px -24px #0b1f4b66}.card:hover::after{opacity:1}
+.card:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.card .ic{display:flex;gap:8px;font-size:26px;color:var(--soft)}
+.card h3{font-size:21px;font-weight:700;margin-top:16px}
+.card p{color:var(--soft);font-size:15px;margin:8px 0 0;flex:1}
+.card .chips{margin-top:16px}.card .chip{font-size:12.5px;padding:3px 9px}
+.card .go{margin-top:18px;font-weight:600;font-size:14.5px;color:var(--acc2)}
+</style>
+<section class="alt" id="codigo"><div class="wrap">
+  <div class="rv"><h2>Código público en GitHub</h2>
+  <p class="lead">Repositorios abiertos para revisar cómo escribo y estructuro código.</p></div>
+  <div class="grid" id="repos"></div>
+</div></section>
+
+<style>
+.xp{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px);align-items:start}
+@media(max-width:900px){.xp{grid-template-columns:minmax(0,1fr)}}
+.role-card{background:var(--band);color:#fff;border-radius:20px;padding:32px;position:sticky;top:96px}
+@media(max-width:900px){.role-card{position:static}}
+.role-card h3{font-size:26px;font-weight:900}.role-card .when{color:#9fb3e8;margin-top:8px;font-size:15px}
+.role-card p{color:#c9d4f2;font-size:15.5px}
+.role-card .chips .chip{background:#ffffff12;border-color:#ffffff22;color:#fff}
+.feats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media(max-width:560px){.feats{grid-template-columns:minmax(0,1fr)}}
+.fx{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px}
+.fx .ico{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:#e0115f14;color:var(--acc2)}
+.fx .ico svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.fx h4{font:700 17.5px "Red Hat Display";margin:14px 0 0}.fx p{color:var(--soft);font-size:15px;margin:6px 0 0}
+.hack{margin-top:16px;background:linear-gradient(135deg,#e0115f,#9e0b45);color:#fff;border-radius:16px;padding:22px;display:flex;gap:16px;align-items:center}
+.hack b{font:900 38px "Red Hat Display"}.hack h4{font:700 18px "Red Hat Display";margin:0}.hack p{margin:4px 0 0;font-size:15px;color:#ffe1ec}
+</style>
+<section id="experiencia"><div class="wrap">
+  <div class="rv" style="margin-bottom:40px"><h2>Experiencia profesional</h2>
+  <p class="lead">Lo que he puesto en producción en un ecosistema de servicios notariales digitales: plataformas que usan ciudadanos y notarías todos los días.</p></div>
+  <div class="xp">
+    <div class="role-card rv">
+      <h3>Desarrollador Full Stack</h3>
+      <div class="when">Sector legaltech · trabajo actual</div>
+      <p>Diseño, desarrollo y despliegue de aplicaciones web de punta a punta en Google Cloud, desde la arquitectura hasta producción. Trabajo frontend en la sede electrónica que usan los ciudadanos y en el sistema de administración de notarías, y backend en las APIs e integraciones que los conectan.</p>
+      <div class="chips"><span class="chip">React</span><span class="chip">Node.js</span><span class="chip">Python · FastAPI</span><span class="chip">PHP · Laravel</span><span class="chip">PostgreSQL</span><span class="chip">Bootstrap</span><span class="chip">jQuery</span><span class="chip">Google Cloud</span></div>
+    </div>
+    <div>
+      <div class="feats" id="feats"></div>
+      <div class="hack rv"><b>2023</b><div><h4>Hackathon Congreso Internacional SOFTIC</h4><p>Reto de Financiera Comultrasan: plataforma de pagos con React y Node.js, autenticación OAuth2 y JWT.</p></div></div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.stk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:18px;margin-top:40px}
+.grp{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:22px}
+.grp h3{font-size:18px;font-weight:700;display:flex;justify-content:space-between;align-items:baseline}
+.grp h3 small{font:500 13px "Red Hat Text";color:var(--soft)}
+.tl{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.tl span{display:inline-flex;align-items:center;gap:7px;font-size:14px;font-weight:500;padding:7px 12px;border-radius:10px;background:var(--panel);border:1px solid var(--line);transition:transform .2s,border-color .2s}
+.tl span:hover{transform:translateY(-2px);border-color:var(--acc)}
+.tl i{font-size:18px}
+.lang{margin-top:36px;display:grid;gap:12px}
+.lang .r{display:grid;grid-template-columns:120px minmax(0,1fr) 70px;gap:14px;align-items:center;font-size:15px;font-weight:600}
+.lang .t{height:10px;border-radius:99px;background:var(--line);overflow:hidden}
+.lang .f{height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--band),var(--acc));transition:width 1.4s cubic-bezier(.2,.7,.2,1)}
+.lang .r small{color:var(--soft);font-weight:500;text-align:right}
+@media(max-width:480px){.lang .r{grid-template-columns:96px minmax(0,1fr)}.lang .r small{display:none}}
+</style>
+<section class="alt" id="stack"><div class="wrap">
+  <div class="rv"><h2>Lenguajes y herramientas</h2>
+  <p class="lead">Todo lo que he usado en proyectos reales, del trabajo o propios. Las barras muestran en qué lenguajes paso más horas hoy.</p></div>
+  <div class="lang rv" id="lang"></div>
+  <div class="stk" id="stk"></div>
+</div></section>
+
+<style>
+.ia{background:radial-gradient(900px 500px at 10% 0%,#1b3a8f,transparent 60%),linear-gradient(180deg,var(--band),var(--band2));color:#fff}
+.ia .lead{color:#b9c6ea}
+.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px;margin-top:40px}
+.tool{position:relative;background:#ffffff0a;border:1px solid #ffffff1c;border-radius:16px;padding:22px;transition:transform .3s,background .3s}
+.tool:hover{transform:translateY(-4px);background:#ffffff12}
+.tool .m{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;font:900 18px "Red Hat Display";color:#fff}
+.tool h3{font-size:19px;font-weight:700;margin-top:14px}.tool p{font-size:14.5px;color:#b9c6ea;margin:6px 0 0}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:44px}
+.how div{border-top:2px solid var(--acc);padding-top:16px}
+.how h4{font:700 18px "Red Hat Display";margin:0}.how p{color:#b9c6ea;font-size:15px;margin:6px 0 0}
+</style>
+<section class="ia" id="ia"><div class="wrap">
+  <div class="rv"><h2>Desarrollo con IA, de forma profesional</h2>
+  <p class="lead">Uso agentes de código a diario para ir más rápido sin bajar la calidad: yo defino la arquitectura, reviso cada cambio y dejo el contexto del proyecto escrito para que cualquier persona o agente pueda retomarlo.</p></div>
+  <div class="tools" id="tools"></div>
+  <div class="how rv">
+    <div><h4>Contexto versionado</h4><p>Cada repo lleva su CLAUDE.md, decisiones de arquitectura (ADR) y un plan por fases, así el trabajo sigue igual en cualquier computador.</p></div>
+    <div><h4>Revisión antes de integrar</h4><p>Una rama por fase y pull request a main; lint, tipos y pruebas corren antes de dar algo por terminado.</p></div>
+    <div><h4>IA dentro del producto</h4><p>Integro modelos en las apps: Claude elige momentos en Clipper Studio y Gemini responde en un chat con personalidad configurable.</p></div>
+  </div>
+</div></section>
+
+<style>
+.tlin{margin-top:40px;position:relative;display:grid;gap:18px;padding-left:28px}
+.tlin::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--acc),var(--line))}
+.ed{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 22px;display:flex;flex-wrap:wrap;gap:4px 18px;align-items:baseline}
+.ed::before{content:"";position:absolute;left:-27px;top:24px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--acc)}
+.ed b{font:700 18px "Red Hat Display";flex:1 1 260px}.ed span{color:var(--soft);font-size:15px}.ed em{font-style:normal;font-weight:600;color:var(--acc2);font-size:14.5px}
+.idi{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+</style>
+<section id="formacion"><div class="wrap">
+  <div class="rv"><h2>Formación</h2></div>
+  <div class="tlin" id="edu"></div>
+  <div class="idi rv"><span class="chip">Español · nativo</span><span class="chip">Inglés · B1 intermedio</span></div>
+</div></section>
+
+<style>
+.contact{background:var(--acc);color:#fff;text-align:center;padding:clamp(64px,9vw,104px) 0}
+.contact h2{font-size:clamp(34px,5vw,58px)}
+.contact p{max-width:56ch;margin:16px auto 0;color:#ffe1ec;font-size:17px}
+.cbtns{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:32px}
+.contact .btn{background:#fff;color:#0b1630}.contact .btn.o{background:transparent;color:#fff;border:1px solid #ffffff80}
+.mail{margin-top:22px;font-size:15px;color:#ffe1ec}
+#copied{display:inline-block;min-width:80px;font-weight:600}
+footer{background:var(--band2);color:#8aa0d6;font-size:14px;padding:26px 0}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+</style>
+<section class="contact" id="contacto"><div class="wrap rv">
+  <h2>¿Construimos algo juntos?</h2>
+  <p>Busco un equipo donde pueda aportar en frontend, backend e integraciones desde el primer día. Respondo rápido.</p>
+  <div class="cbtns">
+    <button class="btn" id="cp" type="button" style="border:0;cursor:pointer;font:inherit;font-weight:600">Copiar correo</button>
+    <a class="btn o" href="https://www.linkedin.com/in/juanquinterodev">LinkedIn</a>
+    <a class="btn o" href="https://github.com/JuanQuinteroSoft">GitHub</a>
+  </div>
+  <div class="mail">juandiegoquintero2505@gmail.com · +57 316 291 5209 · Santander, Colombia <span id="copied" aria-live="polite"></span></div>
+</div></section>
+<footer><div class="wrap"><span>© 2026 Juan Diego Quintero Argüello</span><span><a href="https://github.com/JuanQuinteroSoft">GitHub</a> · <a href="https://www.linkedin.com/in/juanquinterodev">LinkedIn</a></span></div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* marquesina */
+const mq=[['react','React'],['nextjs','Next.js'],['typescript','TypeScript'],['nodejs','Node.js'],['nestjs','NestJS'],['python','Python'],['fastapi','FastAPI'],['php','PHP'],['laravel','Laravel'],['postgresql','PostgreSQL'],['mysql','MySQL'],['mongodb','MongoDB'],['docker','Docker'],['tailwindcss','Tailwind'],['bootstrap','Bootstrap'],['googlecloud','Google Cloud'],['prisma','Prisma'],['redis','Redis'],['linux','Linux'],['git','Git']];
+const one=mq.map(([i,n])=>`<span><i class="devicon-${i}-plain${['nextjs','prisma','fastapi','laravel'].includes(i)?'':' colored'}"></i>${n}</span>`).join('');
+$('#marq').innerHTML=one+one;
+
+/* repos públicos */
+const repos=[
+ ['microservicio-whatsapp','Microservicio WhatsApp','Envío y recepción de mensajes con WhatsApp Cloud API de Meta: webhooks con validación de firma, plantillas y despliegue en Docker.',['PHP','Docker','WhatsApp API','Webhooks'],['php','docker']],
+ ['frontend-ChatIA-influence','Chat IA con personalidad','Chat conversacional con un asistente de IA configurable. Frontend en Next.js con componentes accesibles y backend aparte.',['Next.js','TypeScript','Radix UI','Tailwind'],['nextjs','typescript']],
+ ['bakend-ChatIA-influence','API del chat IA','Servidor Express que conecta con Gemini y mantiene el contexto y las instrucciones del asistente.',['Node.js','Express','Gemini API'],['nodejs','javascript']],
+ ['task-management-platform','Plataforma de tareas','Gestión de tareas con autenticación: API en NestJS con Prisma, JWT y Passport, y frontend en Next.js.',['NestJS','Prisma','JWT','Next.js'],['nestjs','nextjs']],
+ ['TheCountryInfoApp','Country Info App','Explorador de países con fronteras, banderas y gráficas de población que consume APIs públicas a través de un backend propio.',['React','Chart.js','Express','Tailwind'],['react','nodejs']],
+ ['react-user-table-test','Tabla de usuarios','Prueba técnica: CRUD de usuarios con búsqueda, componentes reutilizables y tipado estricto.',['React','TypeScript','Vite'],['react','typescript']],
+ ['E-commerce','E-commerce','Tienda en línea con catálogo y carrito. Tiene demo publicada en Netlify.',['React','Vite','Tailwind'],['react','tailwindcss'],'https://e-commercejdqdeveloper.netlify.app'],
+ ['SeismicActivityRecorder','Registro de actividad sísmica','API REST para registrar y consultar eventos sísmicos con DTOs, middlewares y rutas por versión.',['Node.js','TypeScript','Express'],['nodejs','typescript']],
+ ['LoginChallenge','Login Challenge','Prueba técnica de inicio de sesión con backend en PHP 8 y MySQL.',['PHP','MySQL','JavaScript'],['php','mysql']]
+];
+$('#repos').innerHTML=repos.map(([r,t,d,c,ic,demo])=>`<a class="card rv" href="${demo||'https://github.com/JuanQuinteroSoft/'+r}"><div class="ic">${ic.map(i=>`<i class="devicon-${i}-plain"></i>`).join('')}</div><h3>${t}</h3><p>${d}</p><div class="chips">${c.map(x=>`<span class="chip">${x}</span>`).join('')}</div><div class="go">${demo?'Ver demo en vivo ↗':'Ver repositorio ↗'}</div></a>`).join('');
+
+/* experiencia */
+const I={
+ doc:'<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/>',
+ vid:'<rect x="3" y="6" width="13" height="12" rx="2"/><path d="m16 10 5-3v10l-5-3"/>',
+ msg:'<path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-5A8 8 0 1 1 21 12z"/>',
+ eye:'<path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"/><path d="M7 12h10"/>',
+ card:'<rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/>',
+ id:'<rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="11" r="2.5"/><path d="M6 16c.8-1.5 2-2 3-2s2.2.5 3 2M15 10h3M15 14h3"/>',
+ net:'<circle cx="12" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="M12 7v5M12 12l-6 5M12 12l6 5"/>',
+ bolt:'<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>'
+};
+const feats=[
+ ['doc','Trámites y firmas notariales en línea','Flujos de varios pasos para que el ciudadano haga trámites como copias de escrituras y firme documentos, con login por código OTP.'],
+ ['vid','Videollamadas','Videoconferencias con WebRTC y servidor de señalización, e integración de Zoom Video SDK.'],
+ ['eye','OCR y validación de documentos','Extracción de datos con Google Cloud Vision y un bot en FastAPI que verifica la información.'],
+ ['id','Verificación de identidad','Integración con Veriff para validar identidad y documentos del usuario.'],
+ ['msg','WhatsApp bidireccional','Notificaciones y respuestas por WhatsApp con webhooks, como microservicio independiente.'],
+ ['card','Pagos con Stripe','Checkout en el frontend, webhooks en el backend y conciliación automática de transacciones.'],
+ ['net','APIs e integraciones','APIs REST en Node.js y Express con JWT sobre PostgreSQL; servicios externos por REST y SOAP.'],
+ ['bolt','Rendimiento','Code splitting, bundles más livianos y consultas a base de datos optimizadas.']
+];
+$('#feats').innerHTML=feats.map(([i,t,d])=>`<div class="fx rv"><div class="ico"><svg viewBox="0 0 24 24">${I[i]}</svg></div><h4>${t}</h4><p>${d}</p></div>`).join('');
+
+/* stack */
+const lang=[['JavaScript',92,'diario'],['TypeScript',80,'diario'],['PHP',75,'trabajo'],['Python',62,'proyectos'],['SQL',72,'diario'],['Java',30,'universidad']];
+$('#lang').innerHTML=lang.map(([n,v,t])=>`<div class="r"><span>${n}</span><div class="t"><div class="f" data-w="${v}"></div></div><small>${t}</small></div>`).join('');
+const d=(i,n,plain)=>`<span><i class="devicon-${i}-${plain?'plain':'plain colored'}"></i>${n}</span>`, t=n=>`<span>${n}</span>`;
+const stk=[
+ ['Frontend',[d('react','React'),d('nextjs','Next.js',1),d('typescript','TypeScript'),d('javascript','JavaScript'),d('tailwindcss','Tailwind'),d('bootstrap','Bootstrap'),d('jquery','jQuery'),d('html5','HTML5'),d('css3','CSS3'),d('astro','Astro',1),d('redux','Redux'),t('Zustand'),t('TanStack Query'),t('React Hook Form')]],
+ ['Backend',[d('nodejs','Node.js'),d('express','Express',1).replace('express-plain','express-original'),d('nestjs','NestJS'),d('python','Python'),d('fastapi','FastAPI',1),d('php','PHP'),d('laravel','Laravel',1),t('APIs REST'),t('SOAP'),t('WebSockets'),t('Microservicios'),t('JWT · OAuth2')]],
+ ['Móvil y escritorio',[d('react','React Native'),t('Expo'),t('Capacitor'),t('Tauri'),t('PWA'),t('pywebview')]],
+ ['Datos',[d('postgresql','PostgreSQL'),d('mysql','MySQL'),d('mongodb','MongoDB'),d('redis','Redis'),d('prisma','Prisma',1),t('Drizzle ORM'),t('SQLAlchemy'),d('supabase','Supabase'),t('IndexedDB · Dexie'),t('Zod')]],
+ ['Infraestructura',[d('docker','Docker'),d('googlecloud','Google Cloud'),d('linux','Linux'),d('ubuntu','Ubuntu'),d('git','Git'),d('github','GitHub',1),t('pnpm · Turborepo'),t('Render'),t('Netlify'),d('postman','Postman')]],
+ ['Integraciones',[t('Stripe'),t('Mercado Pago'),t('WhatsApp Cloud API'),t('Google Cloud Vision'),t('Veriff'),t('Zoom Video SDK'),t('WebRTC'),t('Binance API'),t('Anthropic API'),t('Gemini API'),t('Whisper'),t('FFmpeg')]]
+];
+$('#stk').innerHTML=stk.map(([h,a])=>`<div class="grp rv"><h3>${h}<small>${a.length}</small></h3><div class="tl">${a.join('')}</div></div>`).join('');
+
+/* IA */
+const tools=[
+ ['CC','Claude Code','Mi entorno principal: agente en la terminal para construir funcionalidades completas, refactorizar y depurar.','#d97757'],
+ ['Cu','Cursor','Editor con IA para cambios guiados en varios archivos y autocompletado.','#2b2f3a'],
+ ['Ws','Windsurf','Editor con agente para explorar código y prototipar rápido.','#0b8f7a'],
+ ['Cl','Claude','Diseño de arquitectura, revisión de código y documentación.','#c4613f'],
+ ['GP','ChatGPT','Consultas rápidas, depuración y redacción técnica.','#10a37f'],
+ ['Ge','Gemini','Integrado vía API como motor de un chat conversacional.','#3b6fe0']
+];
+$('#tools').innerHTML=tools.map(([m,n,p,c])=>`<div class="tool rv"><div class="m" style="background:${c}">${m}</div><h3>${n}</h3><p>${p}</p></div>`).join('');
+
+/* formación */
+const edu=[['Ingeniería de Sistemas','Universitaria Tecnológica de Santander','2025 – en curso'],['Programación · Talento Tech','Ministerio TIC','2024'],['Técnico Laboral en Desarrollo de Software','Campuslands','2023'],['Fundamentos de Programación y Tecnologías Digitales','Ministerio TIC','2022']];
+$('#edu').innerHTML=edu.map(([a,b,c])=>`<div class="ed rv"><b>${a}</b><span>${b}</span><em>${c}</em></div>`).join('');
+
+/* bot terminal */
+const cliL=['<span class="d">$</span> make check','<span class="d">ruff</span> ........................ <span class="ok">ok</span>','<span class="d">mypy</span> ........................ <span class="ok">ok</span>','<span class="d">pytest</span> unit + integration ..... <span class="ok">passed</span>','<span class="d">$</span> bot-binance check','config ........ <span class="ok">ok</span>','postgres ...... <span class="ok">up</span>','market stream . <span class="ok">SOLUSDT · BTCUSDT</span>','trading LIVE .. <span class="w">desactivado</span>'];
+const cli=$('#cli');let ci=0;
+function cliStep(){if(ci<cliL.length){cli.innerHTML+=cliL[ci++]+'<br>';setTimeout(cliStep,ci===4?900:420)}else setTimeout(()=>{cli.innerHTML='';ci=0;cliStep()},5000)}
+
+/* escritura del rol */
+const roles=['APIs y microservicios','productos SaaS','apps móviles con Expo','integraciones de pagos','herramientas con IA'];
+let ri=0;const ty=$('#typed');
+function roleLoop(){const w=roles[ri];let i=w.length;const del=setInterval(()=>{ty.textContent=w.slice(0,--i);if(i<=0){clearInterval(del);ri=(ri+1)%roles.length;const n=roles[ri];let j=0;const add=setInterval(()=>{ty.textContent=n.slice(0,++j);if(j>=n.length){clearInterval(add);setTimeout(roleLoop,2200)}},55)}},30)}
+
+/* editor */
+const src=[
+ ['c','// juan.ts'],
+ ['','<span class="k">const</span> juan <span class="k">=</span> {'],
+ ['','  rol: <span class="s">"Full Stack Developer"</span>,'],
+ ['','  ubicacion: <span class="s">"Santander, Colombia"</span>,'],
+ ['','  frontend: [<span class="s">"React"</span>, <span class="s">"Next.js"</span>, <span class="s">"Expo"</span>],'],
+ ['','  backend: [<span class="s">"NestJS"</span>, <span class="s">"FastAPI"</span>, <span class="s">"Laravel"</span>],'],
+ ['','  datos: [<span class="s">"PostgreSQL"</span>, <span class="s">"MySQL"</span>, <span class="s">"Redis"</span>],'],
+ ['','  integra: [<span class="s">"Stripe"</span>, <span class="s">"WhatsApp"</span>, <span class="s">"OCR"</span>],'],
+ ['','  construyendo: [<span class="s">"Vytra Cloud"</span>, <span class="s">"MiBarber"</span>],'],
+ ['','  ia: [<span class="s">"Claude Code"</span>, <span class="s">"Cursor"</span>, <span class="s">"Windsurf"</span>],'],
+ ['','  aprendiendo: <span class="n">true</span>,'],
+ ['','};'],
+ ['',''],
+ ['','<span class="k">export default</span> <span class="p">contratar</span>(juan);']
+];
+const code=$('#code'),ln=$('#ln'),term=$('#term');
+ln.innerHTML=src.map((_,i)=>i+1).join('<br>');
+function stripTags(h){const e=document.createElement('div');e.innerHTML=h;return e.textContent}
+function typeCode(){
+ code.innerHTML='';term.innerHTML='$ pnpm dev';let li=0,ch=0,done='';
+ const tick=()=>{
+  if(li>=src.length){code.innerHTML=done+'<span class="caret"></span>';
+   setTimeout(()=>{term.innerHTML='$ pnpm dev<br><span class="ok">✓</span> api   lista en :4000<br><span class="ok">✓</span> web   lista en :3000 · build en 1.8s'},300);
+   setTimeout(typeCode,9000);return}
+  const [cl,h]=src[li],plain=stripTags(h);
+  if(ch<plain.length){ch+=2;code.innerHTML=done+escape(plain.slice(0,ch))+'<span class="caret"></span>';setTimeout(tick,22)}
+  else{done+=(cl?`<span class="${cl}">${h}</span>`:h)+'\n';li++;ch=0;code.innerHTML=done+'<span class="caret"></span>';setTimeout(tick,110)}
+ };tick();
+}
+function escape(s){return s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]))}
+
+/* red de nodos */
+const cv=$('#net'),cx=cv.getContext('2d');let P=[],W=0,H=0;
+function size(){const r=cv.getBoundingClientRect(),dpr=Math.min(devicePixelRatio||1,2);W=r.width;H=r.height;cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0);const n=Math.round(Math.min(80,W*H/16000));P=Array.from({length:n},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.35,vy:(Math.random()-.5)*.35}))}
+let mouse={x:-999,y:-999};cv.parentElement.addEventListener('pointermove',e=>{const r=cv.getBoundingClientRect();mouse={x:e.clientX-r.left,y:e.clientY-r.top}});
+function draw(){cx.clearRect(0,0,W,H);for(const p of P){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1}
+ for(let i=0;i<P.length;i++){const a=P[i];for(let j=i+1;j<P.length;j++){const b=P[j],dx=a.x-b.x,dy=a.y-b.y,dd=dx*dx+dy*dy;if(dd<14000){cx.strokeStyle=`rgba(95,212,255,${.18*(1-dd/14000)})`;cx.beginPath();cx.moveTo(a.x,a.y);cx.lineTo(b.x,b.y);cx.stroke()}}
+  const mx=a.x-mouse.x,my=a.y-mouse.y,md=mx*mx+my*my;if(md<26000){cx.strokeStyle=`rgba(224,17,95,${.5*(1-md/26000)})`;cx.beginPath();cx.moveTo(a.x,a.y);cx.lineTo(mouse.x,mouse.y);cx.stroke()}
+  cx.fillStyle='rgba(159,179,232,.7)';cx.beginPath();cx.arc(a.x,a.y,1.6,0,6.3);cx.fill()}
+ if(!RM)requestAnimationFrame(draw)}
+const netRO=new ResizeObserver(size);netRO.observe(cv);size();draw();
+
+/* aparición al hacer scroll + contadores + barras */
+const io=new IntersectionObserver(es=>{for(const e of es){if(!e.isIntersecting)continue;const el=e.target;el.classList.add('in');
+  el.querySelectorAll?.('.f').forEach(f=>f.style.width=f.dataset.w+'%');io.unobserve(el)}},{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(el.closest('.grid,.feats,.stk,.tools,#edu')?(i%3)*90:0)+'ms';io.observe(el)});
+if(RM)document.querySelectorAll('.f').forEach(f=>f.style.width=f.dataset.w+'%');
+document.querySelectorAll('[data-n]').forEach(el=>{const n=+el.dataset.n;if(RM){el.textContent=n;return}let k=0;const s=setInterval(()=>{el.textContent=++k;if(k>=n)clearInterval(s)},1200/n)});
+
+/* inclinación 3D de capturas y brillo de tarjetas */
+if(!RM&&matchMedia('(hover:hover)').matches){
+ document.querySelectorAll('.tilt').forEach(el=>{el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.transform=`perspective(1200px) rotateY(${x*7}deg) rotateX(${-y*7}deg) scale(1.01)`});el.addEventListener('pointerleave',()=>el.style.transform='')});
+ document.addEventListener('pointermove',e=>{const c=e.target.closest?.('.card');if(!c)return;const r=c.getBoundingClientRect();c.style.setProperty('--mx',e.clientX-r.left+'px');c.style.setProperty('--my',e.clientY-r.top+'px')});
+}
+
+/* copiar correo */
+$('#cp').addEventListener('click',async()=>{try{await navigator.clipboard.writeText('juandiegoquintero2505@gmail.com');$('#copied').textContent='✓ Copiado'}catch(e){$('#copied').textContent='Cópialo de aquí'}setTimeout(()=>$('#copied').textContent='',2500)});
+
+if(RM){code.innerHTML=src.map(([c,h])=>c?`<span class="${c}">${h}</span>`:h).join('\n');cli.innerHTML=cliL.join('<br>')}else{typeCode();setTimeout(roleLoop,2400);cliStep()}
+}
+</script>
+</body>
+</html>
